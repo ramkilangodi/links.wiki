@@ -5,3 +5,10 @@
 [HDD Vs SSD](http://www.storagereview.com/ssd_vs_hdd)
 
 [SATA Vs SAS](http://www.diffen.com/difference/SATA_vs_Serial_Attached_SCSI)
+
+[RAID](http://www.thegeekstuff.com/2010/08/raid-levels-tutorial)
+
+
+Main memory - DRAM
+L2 Cache - SRAM (not L1)
+[SRAM Vs DRAM](http://www.diffen.com/difference/Dynamic_random-access_memory_vs_Static_random-access_memory)
