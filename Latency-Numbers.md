@@ -2,3 +2,4 @@
 
 [L1/L2 cache](http://whatis.techtarget.com/definition/L1-and-L2)
 
+[HDD Vs SSD](http://www.storagereview.com/ssd_vs_hdd)
