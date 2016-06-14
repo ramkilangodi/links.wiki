@@ -6,7 +6,7 @@
 
 [SATA Vs SAS](http://www.diffen.com/difference/SATA_vs_Serial_Attached_SCSI)
 
-[RAID](http://www.thegeekstuff.com/2010/08/raid-levels-tutorial)
+[RAID - Redundant Array of Inexpensive (Independent) Disks ](http://www.thegeekstuff.com/2010/08/raid-levels-tutorial)
 
 
 Main memory - DRAM
