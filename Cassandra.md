@@ -1,0 +1,1 @@
+[Cassandra & SSD](http://www.slideshare.net/rbranson/cassandra-and-solid-state-drives)
