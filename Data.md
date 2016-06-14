@@ -1,0 +1,5 @@
+Sharding
+
+Partitioning
+
+NoSQL
