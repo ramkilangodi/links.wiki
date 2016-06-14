@@ -8,7 +8,9 @@
 
 [RAID - Redundant Array of Inexpensive (Independent) Disks ](http://www.thegeekstuff.com/2010/08/raid-levels-tutorial)
 
+[Parity](https://en.wikipedia.org/wiki/Parity_bit)
+[CRC](https://en.wikipedia.org/wiki/Cyclic_redundancy_check)
 
-Main memory - DRAM
-L2 Cache - SRAM (not L1)
+
+Main memory - DRAM ; L2 Cache - SRAM (not L1)
 [SRAM Vs DRAM](http://www.diffen.com/difference/Dynamic_random-access_memory_vs_Static_random-access_memory)
